@@ -1,0 +1,17 @@
+{
+  "extends": {
+    "config": "config/cluster.json",
+    "shape": "tp3-triangle-4k"
+  },
+  "notes": "Three Sparks, 4 KiB kernel, no loop.",
+  "unset": [
+    "glp"
+  ],
+  "set": {
+    "deployment": {
+      "path": "@DEPLOY_PATH@",
+      "repository": "@FORK_URL@",
+      "branch": "loop"
+    }
+  }
+}

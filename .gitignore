@@ -1,0 +1,7 @@
+STATE.md
+__pycache__/
+*.pyc
+config/
+scripts/serve.sh
+scripts/exp.sh
+scripts/lcb_arms.sh
